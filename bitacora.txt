@@ -32,3 +32,5 @@
 (15)	Corregimos el fichero a mano
 	git add direccion.txt
 	git commit -m "Paso15"
+(16)	git branch RamaC
+(17)	git checkout RamaC
