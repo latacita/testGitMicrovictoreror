@@ -9,3 +9,14 @@
 (01)	Clone  				git clone https://github.com/latacita/testGitMicrovictoreror.git .
 (02)	git add bitacora.txt
 (03)	git commit -m "Paso 03"
+	git push -u origin master
+(04)	 git branch RamaA
+(05)	 git branch RamaB
+(06)	git checkout RamaA
+(07)	Editar txt desde notepad
+(08)	git add bitacora.txt
+	git add direccion.txt
+	git commit -m "Paso 08"
+(09)	git checkout RamaB
+(10)	Editar el archivo direccion desde NotePad
+(11)	git 
