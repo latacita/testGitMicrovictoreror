@@ -1,6 +1,6 @@
-Centro:
-Calle:
-Número:
-CP: 
-Ciudad: 
-Provincia: 
+Centro:Facultad de ciencias
+Calle:Avenida los Castros
+Número:s/n
+CP: 39007
+Ciudad: Santander
+Provincia: Santander
