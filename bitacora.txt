@@ -1,8 +1,9 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre):   Victorero Caballero, Raquel        %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(01)	Clone  				git clone https://github.com/latacita/testGitMicrovictoreror.git .
