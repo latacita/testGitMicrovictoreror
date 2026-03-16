@@ -7,3 +7,5 @@
  Paso   Acción                       Notas
 ====== ============================ ================================
 (01)	Clone  				git clone https://github.com/latacita/testGitMicrovictoreror.git .
+(02)	git add bitacora.txt
+(03)	git commit -m "Paso 03"
