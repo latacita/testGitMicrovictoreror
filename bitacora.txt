@@ -34,3 +34,25 @@
 	git commit -m "Paso15"
 (16)	git branch RamaC
 (17)	git checkout RamaC
+(18)	Edito a mano
+(19)	git branch RamaD
+ 	git push -u origin RamaD
+	git checkout RamaD
+(20)	git add calificacion.txt
+	 git commit -m "Paso 21"
+(21)	git checkout RamaC
+(22)	git add direccion.txt
+	 git add bitacora.txt
+(23)	git commit -m "Paso 23"
+(26)	 git merge RamaD		Fast-forward
+ 					calificacion.txt | 1 +
+ 					1 file changed, 1 insertion(+)
+ 					create mode 100644 calificacion.txt
+(27)	 git merge RamaC		Merge made by the 'ort' strategy.
+ 					bitacora.txt  | 4 +++-
+ 					direccion.txt | 2 +-
+ 					2 files changed, 4 insertions(+), 2 deletions(-)
+(28)	git tag "Conseguido"
+(29)	git add *.txt
+(30)	git commit -m "Paso 30"
+(31) 	git push
