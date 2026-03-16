@@ -24,4 +24,11 @@
 	git commit -m "Paso11"
 (12)	git checkout master
 (13)	git merge RamaA			Fast-forward
-(14)	git merge RamaB	
+(14)	git merge RamaB			Auto-merging bitacora.txt
+					CONFLICT (content): Merge conflict in bitacora.txt
+					Auto-merging direccion.txt
+					CONFLICT (content): Merge conflict in direccion.txt
+					Automatic merge failed; fix conflicts and then commit the result.
+(15)	Corregimos el fichero a mano
+	git add direccion.txt
+	git commit -m "Paso15"
